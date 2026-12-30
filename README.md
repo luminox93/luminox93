@@ -27,8 +27,6 @@
 ### [maintenance-audit-mcp](https://github.com/luminox93/maintenance-audit-mcp)
 가짜 데이터로 도는 정비 기록 감사 예제. SQLite 질의, 읽기 전용 MCP 도구 6개, 판정 · 독립 검사 파이프라인으로 에이전트가 기록을 어떻게 검증해야 하는지 보여줍니다.
 
-### [ALTER](https://github.com/luminox93/ALTER)
-Advisor · Librarian · Tutor · Editor · Roommate 다섯 역할로 분리한 mastery 기반 독학 하네스. 시간이나 분량이 아니라 학습자 산출물과 증거가 생길 때만 Stage를 넘깁니다.
 
 ### [ntag424_python](https://github.com/luminox93/ntag424_python) · [NTAG_writer](https://github.com/luminox93/NTAG_writer)
 NTAG 424 DNA 도구 모음. Python에서는 `pyscard`와 `pycryptodome`으로 AES-CMAC, IV Rotation, APDU 통신을 구현했습니다.
