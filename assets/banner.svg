@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="최동현, 현장을 잘 이해하는 개발자">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070d1a"/>
+      <stop offset="0.55" stop-color="#0b1e33"/>
+      <stop offset="1" stop-color="#063b3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5b544"/>
+      <stop offset="0.55" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+  <circle cx="1055" cy="52" r="150" fill="none" stroke="#2dd4bf" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="1055" cy="52" r="105" fill="none" stroke="#f5b544" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="6 10"/>
+  <path d="M690 292 C800 220 850 300 950 228 S1110 150 1180 178" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10" opacity="0.85"/>
+  <g font-family="'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="82" font-size="21" font-weight="700" letter-spacing="5" fill="#f5b544">FIELD-DRIVEN DEVELOPER</text>
+    <text x="68" y="158" font-size="76" font-weight="800" fill="#f8fafc">최동현</text>
+    <text x="72" y="208" font-size="34" font-weight="700" fill="#99f6e4">현장을 잘 이해하는 개발자</text>
+    <text x="72" y="252" font-size="22" fill="#cbd5e1">물류 로봇 정비 현장의 불편을 내부 도구로 바꾸고,</text>
+    <text x="72" y="284" font-size="22" fill="#cbd5e1">AI 에이전트를 승인 · 로그 · 평가까지 갖춘 운영 구조로 넣습니다.</text>
+  </g>
+  <g font-family="'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+    <rect x="792" y="84" width="316" height="190" rx="22" fill="#0f172a" fill-opacity="0.72" stroke="#2dd4bf" stroke-opacity="0.45"/>
+    <circle cx="830" cy="118" r="7" fill="#f5b544"/>
+    <circle cx="856" cy="118" r="7" fill="#2dd4bf"/>
+    <circle cx="882" cy="118" r="7" fill="#38bdf8"/>
+    <text x="950" y="126" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="3" fill="#e2e8f0">AGENT OPS</text>
+    <g font-size="19" font-weight="700">
+      <rect x="824" y="148" width="84" height="38" rx="19" fill="#f5b544"/>
+      <text x="866" y="174" text-anchor="middle" fill="#111827">승인</text>
+      <rect x="922" y="148" width="84" height="38" rx="19" fill="#134e4a" stroke="#2dd4bf"/>
+      <text x="964" y="174" text-anchor="middle" fill="#99f6e4">로그</text>
+      <rect x="824" y="202" width="84" height="38" rx="19" fill="#0c4a6e" stroke="#38bdf8"/>
+      <text x="866" y="228" text-anchor="middle" fill="#bae6fd">평가</text>
+      <rect x="922" y="202" width="154" height="38" rx="19" fill="#1e293b" stroke="#f5b544"/>
+      <text x="999" y="228" text-anchor="middle" fill="#fde68a">671 ROBOTS</text>
+    </g>
+  </g>
+  <rect x="0" y="352" width="1200" height="8" fill="url(#accent)"/>
+</svg>
