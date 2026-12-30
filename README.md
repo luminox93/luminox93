@@ -1,9 +1,5 @@
-<h1 align="center">최동현</h1>
-
 <p align="center">
-  <strong>현장을 잘 이해하는 개발자</strong><br>
-  물류 로봇 정비 현장의 불편을 내부 도구로 바꾸고,<br>
-  AI 에이전트를 승인 · 로그 · 평가까지 갖춘 운영 구조로 넣습니다.
+  <img src="assets/banner.svg" alt="최동현 — 현장을 잘 이해하는 개발자. 물류 로봇 정비 현장의 불편을 내부 도구로 바꾸고, AI 에이전트를 승인·로그·평가까지 갖춘 운영 구조로 넣습니다." width="100%">
 </p>
 
 <p align="center">
