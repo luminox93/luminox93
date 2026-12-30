@@ -1,16 +1,14 @@
-## Hi there 👋
+# 최동현
 
-<!--
-**luminox93/luminox93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+현장을 잘 이해하는 개발자. 물류 로봇 정비 현장에서 만든 내부 도구와, AI 에이전트를 업무에 넣는 일을 합니다.
 
-Here are some ideas to get you started:
+## 하는 일
+- AX: AI를 업무 흐름에 넣어 일하는 방식을 바꾸기
+- 에이전트 하네스: 승인, 로그, 평가까지 갖춘 운영 구조
+- 현장 도구: 정비 이력, 부품 추적 같은 실제 문제를 푸는 내부 도구
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 기술
+Python, FastAPI, TypeScript, React, SQLite
+
+## 연락
+memoji1236@gmail.com
