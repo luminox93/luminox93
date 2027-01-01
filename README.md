@@ -2,6 +2,20 @@
   <img src="assets/banner.svg" alt="최동현 — 반복되는 기록과 확인을 작은 시스템으로 바꾸는 개발자" width="100%">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle_VM-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle VM">
+  <img src="https://img.shields.io/badge/Cloudflare_Tunnel-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Tunnel">
+  <img src="https://img.shields.io/badge/systemd-1E293B?style=flat-square&logo=linux&logoColor=white" alt="systemd">
+</p>
+
 ## 안녕하세요, 최동현입니다.
 
 반복되는 기록과 확인 업무를 줄이는 도구를 만드는 것을 좋아합니다. 불편한 과정을 보면 어디서 시간이 새고 어디서 실수가 생기는지 먼저 살펴보고, 작은 시스템으로 바꿔 실제로 나아졌는지 확인하는 편입니다.
@@ -12,9 +26,6 @@
 | :--- | :--- |
 | **Focus** | Agent Harness · RAG Evaluation · 업무 자동화 · 데이터 검증 |
 | **Currently** | 작업 상태·승인·로그·평가를 다루는 하네스 구현, RAG와 Wiki의 검색·인용·작업 성공률 측정 |
-| **Backend** | Python · FastAPI · SQLite |
-| **Frontend** | TypeScript · React |
-| **Runtime** | Oracle VM · Cloudflare Tunnel · systemd |
 
 ---
 
