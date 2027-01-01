@@ -1,41 +1,31 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="최동현 — 현장을 잘 이해하는 개발자. 물류 로봇 정비 현장의 불편을 내부 도구로 바꾸고, AI 에이전트를 승인·로그·평가까지 갖춘 운영 구조로 넣습니다." width="100%">
+  <img src="assets/banner.svg" alt="최동현 — 현장을 잘 이해하는 개발자" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-</p>
+나는 사람이 반복해서 기록하고, 대조하고, 판단하던 일을 시스템으로 바꾸는 개발자다.
 
----
+관심은 AI를 붙이는 것 자체보다, 불확실한 일을 어디까지 맡기고, 무엇을 사람이 승인하며, 결과를 어떻게 검증할지 설계하는 데 있다. 자동화가 늘수록 사람의 판단이 사라지는 것이 아니라, 판단이 필요한 지점이 더 분명해져야 한다고 본다.
 
-## 현장에서 만든 것
+모르는 영역에서는 아는 것과 모르는 것을 나누고, 가설을 세워 작은 산출물로 확인한다. 기술은 목적이 아니라 현장의 제약 안에서 책임질 수 있는 결과를 만들기 위한 수단이다.
 
-| **671대** | **10분+ → 2분** | **5fps → 24fps** | **7일** |
-| :---: | :---: | :---: | :---: |
-| 정비 현장의 물류 로봇 | Excel 3종 정비기록 작성·보고 시간 | 휴대전화 웹앱 자세 채점 성능 | 처음 다루는 NTAG424 검증 로직 개발 |
+## 내가 문제를 다루는 방식
 
-- **정비존 내부 도구** — 로봇 고장·수리·사건사고 기록과 부품 행방·부족·누락 계산을 한곳으로 모으고, 형태가 다른 Excel 세 개 작성을 자동화했습니다. 오기입·기입누락은 100건당 5~10건에서 1~3건으로 줄었습니다.
-- **walkd 자세 채점 서비스** — 회사 유일한 개발자로 MediaPipe를 독학해 한 달 만에 MVP를 만들고, 동작을 구별하는 포인트만 추적하는 코사인 유사도 채점을 설계해 웹앱 성능을 끌어올렸습니다.
-- **NTAG424 적합 사용자 검증** — 공식 문서를 보며 독학해 콘텐츠 도용과 계정 어뷰징을 막는 인증 로직을 개발했습니다.
+- **자동화보다 먼저 문제와 책임 경계를 정의한다.** 무엇을 맡길 수 있는지보다, 무엇이 틀렸을 때 누가 어떻게 알아차리고 멈출 수 있는지를 먼저 정한다.
+- **생성보다 검증 가능한 결과를 우선한다.** 그럴듯한 출력보다 근거, 로그, 평가 기준, 다시 확인할 수 있는 기록을 남긴다.
+- **현장에서 실제로 쓰이는 조건을 설계에 포함한다.** 입력이 지저분하고, 시간이 부족하고, 예외가 반복되는 환경을 전제로 만든다.
+- **배운 것은 산출물과 수치로 남긴다.** 처음 다루는 영역도 공식 문서와 작은 실험으로 확인하며, 이해를 결과로 증명하려 한다.
 
-## 공개 프로젝트
+## 지금 집중하는 것
 
-### [maintenance-audit-mcp](https://github.com/luminox93/maintenance-audit-mcp)
-가짜 데이터로 도는 정비 기록 감사 예제. SQLite 질의, 읽기 전용 MCP 도구 6개, 판정 · 독립 검사 파이프라인으로 에이전트가 기록을 어떻게 검증해야 하는지 보여줍니다.
+에이전트에게 일을 맡기는 구조를 설계하고 있다. 여러 AI를 불러 쓰는 데서 멈추지 않고, 승인·로그·평가·작업 성공률까지 포함해 운영할 수 있는 하네스를 만드는 것이 목표다.
 
+동시에 현장 업무를 데이터와 검증이 있는 도구로 바꾸는 일을 계속한다. 기록·보고·대조처럼 사람이 반복하던 일을 줄이되, 최종 판단과 책임의 경계는 흐리지 않는 방식이다.
 
-### [ntag424_python](https://github.com/luminox93/ntag424_python) · [NTAG_writer](https://github.com/luminox93/NTAG_writer)
-NTAG 424 DNA 도구 모음. Python에서는 `pyscard`와 `pycryptodome`으로 AES-CMAC, IV Rotation, APDU 통신을 구현했습니다.
+## 이 원칙이 실제로 작동한 사례
 
-## 지금 파는 것
-
-- **에이전트 하네스** — 여러 AI를 불러 쓰는 것에서 멈추지 않고, 승인 · 로그 · 평가 · 작업 성공률까지 재는 운영 구조
-- **현장 업무의 시스템화** — 기록 · 보고 · 대조처럼 사람이 반복하던 일을 데이터와 검증이 있는 도구로 바꾸기
-- **빠르게 배우고 증거로 남기기** — 처음 다루는 기술도 공식 문서와 실제 산출물로 확인하며 투입되기
+- 물류 로봇 **671대**가 있는 정비 현장에서 기록과 부품 흐름을 한곳으로 모으고, 형태가 다른 Excel 세 개의 작성·보고를 자동화했다. 작성 시간은 **10분 이상에서 2분**으로, 오기입·기입누락은 100건당 **5~10건에서 1~3건**으로 줄었다.
+- 처음 다루는 자세 인식 기술을 독학해 웹앱 MVP를 만들었고, 동작을 구별하는 지점만 추적하는 채점 방식을 설계해 성능을 **5fps에서 24fps**로 끌어올렸다.
+- 처음 접한 NTAG424 인증 구조를 공식 문서로 파고들어 **7일** 안에 검증 로직을 구현했다. 공개한 작은 증거로는 [maintenance-audit-mcp](https://github.com/luminox93/maintenance-audit-mcp)와 [ntag424_python](https://github.com/luminox93/ntag424_python)이 있다.
 
 ## 기술
 
