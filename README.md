@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-editorial.svg" alt="최동현 — 반복되는 기록과 확인을 작은 시스템으로 바꾸는 개발자" width="100%">
+  <img src="assets/banner-v3.svg" alt="최동현 — 반복되는 기록과 확인을 작은 시스템으로 바꾸는 개발자" width="100%">
 </p>
 
 <p align="center">
